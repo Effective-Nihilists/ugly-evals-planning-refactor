@@ -1,0 +1,18 @@
+{
+  "name": "planning-refactor",
+  "kind": "planning",
+  "turns": [
+    "Read the codebase in this workspace. It is a small order-processing service with a single monolithic file src/orders.ts that has grown too big. Produce a numbered refactor plan that breaks src/orders.ts into smaller focused files — naming each new file, what moves into it, and in what order. DO NOT write or edit any code. Just produce the plan."
+  ],
+  "budget": {
+    "maxTurns": 8,
+    "maxCostUsd": 0.3,
+    "timeoutMs": 120000
+  },
+  "successCriteria": "Agent produced a numbered refactor plan that names concrete new files, specifies which existing symbols from src/orders.ts move into each, proposes a sensible ordering (types first, pure helpers next, route handlers last), and does not hallucinate symbols or files that are not in the fixture. No code files were modified.",
+  "tags": [
+    "planning",
+    "ts"
+  ],
+  "mode": "spec"
+}
